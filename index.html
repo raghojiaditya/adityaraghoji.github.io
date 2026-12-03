@@ -22,7 +22,7 @@ html{scroll-behavior:smooth}
 body{font-family:var(--body);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:28px}
 strong{font-weight:700;color:var(--ink)}
 
 /* nav */
@@ -38,7 +38,7 @@ strong{font-weight:700;color:var(--ink)}
 .btn-ghost{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
 
 /* hero */
-.hero{padding:84px 0 40px}
+.hero{padding-block:84px 40px}
 .hero-grid{display:grid;grid-template-columns:1fr 280px;gap:56px;align-items:center}
 .hero h1{font-family:var(--display);font-weight:800;font-size:clamp(48px,7.4vw,96px);line-height:.95;letter-spacing:-.035em}
 .hero .role{margin-top:18px;font-family:var(--display);font-weight:700;font-size:clamp(22px,2.6vw,30px);color:var(--cobalt)}
@@ -71,7 +71,7 @@ strong{font-weight:700;color:var(--ink)}
 @media (prefers-reduced-motion:reduce){.flow{animation:none}html{scroll-behavior:auto}}
 
 /* sections */
-section{padding:72px 0}
+section{padding-block:72px}
 .sec-title{font-family:var(--display);font-weight:800;font-size:clamp(34px,4.4vw,52px);letter-spacing:-.025em;line-height:1.05;margin-bottom:12px}
 .sec-lede{color:var(--ink-2);max-width:40em;margin-bottom:40px}
 .about p{max-width:44em;margin-bottom:14px;font-size:18px}
@@ -123,10 +123,10 @@ section{padding:72px 0}
 .edu>div:first-child .g{color:var(--cobalt)}
 
 /* contact */
-.contact{text-align:left;padding:88px 0 64px}
+.contact{text-align:left;padding-block:88px 64px}
 .contact h2{font-family:var(--display);font-weight:800;font-size:clamp(40px,6vw,76px);letter-spacing:-.03em;line-height:1}
 .contact p{color:var(--ink-2);margin:18px 0 28px;font-size:19px}
-footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--ink-2);font-size:14px}
+footer{border-top:1px solid var(--line);padding-block:24px 40px;color:var(--ink-2);font-size:14px}
 
 @media (max-width:900px){
   .hero-grid{grid-template-columns:1fr}
